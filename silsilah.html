@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website pribadi keluarga kami. Berbagi cerita, galeri foto, dan kenangan berharga.">
+    <meta name="keywords" content="keluarga, website keluarga, profil keluarga, foto keluarga, acara keluarga">
+    <meta name="author" content="Nama Anda">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silsilah Keluarga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 data-aos="fade-down">Silsilah Keluarga</h1>
+        <nav data-aos="fade-up" data-aos-delay="200">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang_kami.html">Tentang Kami</a></li>
+                <li><a href="galeri.html">Galeri Foto</a></li>
+                <li><a href="acara.html">Acara</a></li>
+                <li><a href="silsilah.html" class="active">Silsilah</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="family-tree" data-aos="fade-in">
+            <h2>Pohon Keluarga</h2>
+            <ul class="tree-list">
+                <li data-aos="flip-up" data-aos-delay="100">
+                    <strong>Kakek & Nenek</strong>
+                    <ul>
+                        <li data-aos="flip-up" data-aos-delay="200">
+                            <strong>Ayah & Ibu</strong>
+                            <ul>
+                                <li data-aos="flip-up" data-aos-delay="300">
+                                    <strong>Kamu & Pasanganmu (jika ada)</strong>
+                                    <ul>
+                                        <li data-aos="flip-up" data-aos-delay="400">Anak Pertama</li>
+                                        <li data-aos="flip-up" data-aos-delay="500">Anak Kedua</li>
+                                        <li data-aos="flip-up" data-aos-delay="600">Anak Ketiga</li>
+                                    </ul>
+                                </li>
+                                <li data-aos="flip-up" data-aos-delay="300">Paman & Bibi</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer data-aos="fade-up">
+        <p>&copy; 2025 Keluarga Kami. Semua hak cipta dilindungi.</p>
+    </footer>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

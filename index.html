@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website pribadi keluarga kami. Berbagi cerita, galeri foto, dan kenangan berharga.">
+    <meta name="keywords" content="keluarga, website keluarga, profil keluarga, foto keluarga, acara keluarga">
+    <meta name="author" content="Nama Anda">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Keluarga Kami</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        .animate {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .animate.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Tambahan style khusus untuk setiap elemen */
+        .featured-photos .animate, .member-card-container .animate {
+            transform: scale(0.8);
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55), opacity 0.8s ease-out;
+        }
+        .featured-photos .animate.show, .member-card-container .animate.show {
+            transform: scale(1);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1 data-aos="fade-down" data-aos-duration="1000">Selamat Datang di Website Keluarga Kami</h1>
+        <nav data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+            <ul>
+                   <li><a href="index.html">Beranda</a></li>
+                   <li><a href="tentang_kami.html">Tentang Kami</a></li>
+                   <li><a href="galeri.html">Galeri Foto</a></li>
+                   <li><a href="acara.html">Acara</a></li>
+                   <li><a href="silsilah.html">Silsilah</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-cover">
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <h2>Kisah Keluarga Kami</h2>
+            <p>Tempat di mana setiap momen berharga diceritakan dan dibagikan.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="intro" data-aos="fade-right">
+            <h2>Tentang Keluarga Kami</h2>
+            <p>Selamat datang! Ini adalah tempat di mana kami berbagi cerita, kenangan, dan momen spesial keluarga.</p>
+            <p>Keluarga saya adalah tempat saya belajar tentang kasih sayang, kebersamaan, dan saling mendukung. Walaupun hidup kami sederhana, keluarga saya selalu penuh dengan kebahagiaan dan kehangatan. Setiap anggota keluarga memiliki peran penting yang membuat kami semakin dekat satu sama lain. Bagi saya, keluarga adalah harta yang paling berharga dalam hidup, karena dari merekalah saya mendapatkan semangat, perhatian, dan dukungan untuk terus melangkah maju.</p>
+
+            </section>
+
+        <section class="featured-photos">
+            <h2>Momen Pilihan</h2>
+            <div class="photo-grid">
+                <img src="images/foto_keluarga_1.jpg" alt="Foto Keluarga 1" data-aos="zoom-in" data-aos-delay="200">
+                <img src="images/foto2.jpg" alt="Foto Keluarga 2" data-aos="zoom-in" data-aos-delay="400">
+                <img src="images/foto_keluarga_3.jpg" alt="Foto Keluarga 3" data-aos="zoom-in" data-aos-delay="600">
+            </div>
+        </section>
+    </main>
+
+    <footer data-aos="fade-up">
+        <p>&copy; 2025 Keluarga Kami. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>
